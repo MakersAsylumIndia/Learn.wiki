@@ -20,15 +20,16 @@ Our **Death Star** laser cutter is from [SIL Lasers](http://silasers.com/) in Pu
 **LIMITS & PREREQUISITES**  
 
 Death Star supports the following materials (for cutting/engraving) and thicknesses (for cutting)
-MDF : up to 10 mm thick
-Acrylic : up to 10 mm thick
-Paper : 
-Plywood : 
+* MDF : up to 10 mm thick
+* Acrylic : up to 10 mm thick
+* Paper : 
+* Plywood : 
 
-For cutting, a "Vector" format file is preferred. Death Star software only supports .DXF (ver R10) non-proprietary format and .CDR, .DWG proprietary formats
+For cutting, a "Vector" format file is preferred. Death Star software only supports .DXF (ver R10) non-proprietary format and .CDR, .DWG proprietary formats  
 
-For engraving, most common image formats are supported such as .JPG, .BMP, .TIFF, .GIF, .PCX.
+For engraving, most common image formats are supported such as .JPG, .BMP, .TIFF, .GIF, .PCX.  
 
-A Windows-only computer running the proprietary [RDworks software](http://rdworks.software.informer.com/8.0/) is required to send the .gcode format file required by the laser.
+A Windows-only computer running the proprietary [RDworks software](http://rdworks.software.informer.com/8.0/) is required to send the .gcode format file required by the laser.  
+
 
 
