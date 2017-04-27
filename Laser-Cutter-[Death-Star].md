@@ -1,6 +1,6 @@
 The Death Star laser cutter is from [SIL Lasers](http://silasers.com/) in Pune.
 
-## FEATURES
+# FEATURES
 
 Laser type	CO2 DC glass laser tube
 Laser power	60/80/100/130/150 Watt
