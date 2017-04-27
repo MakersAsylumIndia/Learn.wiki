@@ -1,4 +1,4 @@
-The Death Star laser cutter is from [SIL Lasers](http://silasers.com/) in Pune.
+Our **Death Star** laser cutter is from [SIL Lasers](http://silasers.com/) in Pune.
 
 ### FEATURES
 
