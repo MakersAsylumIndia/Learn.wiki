@@ -4,4 +4,4 @@ We'll be documenting how-to's about the various tools and equipment at the Maker
 ---
 ## Index
 
-[Laser Cutter - Death Star](https://github.com/MakersAsylumIndia/Learn/wiki/Laser-Cutter-%5BDeath-Star%5D)
+* [Laser Cutter - Death Star](https://github.com/MakersAsylumIndia/Learn/wiki/Laser-Cutter-%5BDeath-Star%5D)
