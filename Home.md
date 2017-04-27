@@ -4,4 +4,4 @@ We'll be documenting how-to's about the various tools and equipment at the Maker
 ---
 ## Index
 
-Death Star - The Laser Cutter
+[Death Star - The Laser Cutter](/Laser-Cutter-%5BDeath-Star%5D)
