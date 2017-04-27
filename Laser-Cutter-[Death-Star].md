@@ -17,7 +17,8 @@ Our **Death Star** laser cutter is from [SIL Lasers](http://silasers.com/) in Pu
 
 ### USER GUIDE
 
-**LIMITS & PREREQUISITES**
+**LIMITS & PREREQUISITES**  
+
 Death Star supports the following materials (for cutting/engraving) and thicknesses (for cutting)
 MDF : up to 10 mm thick
 Acrylic : up to 10 mm thick
